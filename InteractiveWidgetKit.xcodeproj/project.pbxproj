@@ -6,14 +6,83 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		701E42CE2E9D11C300A900DC /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 701E42CD2E9D11C200A900DC /* WidgetKit.framework */; };
+		701E42D02E9D11C300A900DC /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 701E42CF2E9D11C300A900DC /* SwiftUI.framework */; };
+		701E42DD2E9D11C700A900DC /* ToDoWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 701E42CB2E9D11C100A900DC /* ToDoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		701E42DB2E9D11C700A900DC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 701E42B12E9D114D00A900DC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 701E42CA2E9D11C100A900DC;
+			remoteInfo = ToDoWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		701E42E22E9D11C700A900DC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				701E42DD2E9D11C700A900DC /* ToDoWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		701E42B92E9D114D00A900DC /* InteractiveWidgetKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InteractiveWidgetKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		701E42CB2E9D11C100A900DC /* ToDoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ToDoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		701E42CD2E9D11C200A900DC /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		701E42CF2E9D11C300A900DC /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		701E42DE2E9D11C700A900DC /* Exceptions for "ToDoWidget" folder in "ToDoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 701E42CA2E9D11C100A900DC /* ToDoWidgetExtension */;
+		};
+		701E42E62E9D145300A900DC /* Exceptions for "InteractiveWidgetKit" folder in "ToDoWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ToDo.swift,
+			);
+			target = 701E42CA2E9D11C100A900DC /* ToDoWidgetExtension */;
+		};
+		701E42EA2E9D199600A900DC /* Exceptions for "ToDoWidget" folder in "InteractiveWidgetKit" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CompleteToDoIntent.swift,
+			);
+			target = 701E42B82E9D114D00A900DC /* InteractiveWidgetKit */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		701E42BB2E9D114D00A900DC /* InteractiveWidgetKit */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				701E42E62E9D145300A900DC /* Exceptions for "InteractiveWidgetKit" folder in "ToDoWidgetExtension" target */,
+			);
 			path = InteractiveWidgetKit;
+			sourceTree = "<group>";
+		};
+		701E42D12E9D11C300A900DC /* ToDoWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				701E42EA2E9D199600A900DC /* Exceptions for "ToDoWidget" folder in "InteractiveWidgetKit" target */,
+				701E42DE2E9D11C700A900DC /* Exceptions for "ToDoWidget" folder in "ToDoWidgetExtension" target */,
+			);
+			path = ToDoWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +95,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		701E42C82E9D11C100A900DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				701E42D02E9D11C300A900DC /* SwiftUI.framework in Frameworks */,
+				701E42CE2E9D11C300A900DC /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +111,8 @@
 			isa = PBXGroup;
 			children = (
 				701E42BB2E9D114D00A900DC /* InteractiveWidgetKit */,
+				701E42D12E9D11C300A900DC /* ToDoWidget */,
+				701E42CC2E9D11C200A900DC /* Frameworks */,
 				701E42BA2E9D114D00A900DC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +121,18 @@
 			isa = PBXGroup;
 			children = (
 				701E42B92E9D114D00A900DC /* InteractiveWidgetKit.app */,
+				701E42CB2E9D11C100A900DC /* ToDoWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		701E42CC2E9D11C200A900DC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				701E42CD2E9D11C200A900DC /* WidgetKit.framework */,
+				701E42CF2E9D11C300A900DC /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +145,12 @@
 				701E42B52E9D114D00A900DC /* Sources */,
 				701E42B62E9D114D00A900DC /* Frameworks */,
 				701E42B72E9D114D00A900DC /* Resources */,
+				701E42E22E9D11C700A900DC /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				701E42DC2E9D11C700A900DC /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				701E42BB2E9D114D00A900DC /* InteractiveWidgetKit */,
@@ -69,6 +161,28 @@
 			productName = InteractiveWidgetKit;
 			productReference = 701E42B92E9D114D00A900DC /* InteractiveWidgetKit.app */;
 			productType = "com.apple.product-type.application";
+		};
+		701E42CA2E9D11C100A900DC /* ToDoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 701E42DF2E9D11C700A900DC /* Build configuration list for PBXNativeTarget "ToDoWidgetExtension" */;
+			buildPhases = (
+				701E42C72E9D11C100A900DC /* Sources */,
+				701E42C82E9D11C100A900DC /* Frameworks */,
+				701E42C92E9D11C100A900DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				701E42D12E9D11C300A900DC /* ToDoWidget */,
+			);
+			name = ToDoWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ToDoWidgetExtension;
+			productReference = 701E42CB2E9D11C100A900DC /* ToDoWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +195,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					701E42B82E9D114D00A900DC = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					701E42CA2E9D11C100A900DC = {
 						CreatedOnToolsVersion = 26.0;
 					};
 				};
@@ -100,12 +217,20 @@
 			projectRoot = "";
 			targets = (
 				701E42B82E9D114D00A900DC /* InteractiveWidgetKit */,
+				701E42CA2E9D11C100A900DC /* ToDoWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		701E42B72E9D114D00A900DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		701E42C92E9D11C100A900DC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +247,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		701E42C72E9D11C100A900DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		701E42DC2E9D11C700A900DC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 701E42CA2E9D11C100A900DC /* ToDoWidgetExtension */;
+			targetProxy = 701E42DB2E9D11C700A900DC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		701E42C22E9D114E00A900DC /* Debug */ = {
@@ -310,6 +450,66 @@
 			};
 			name = Release;
 		};
+		701E42E02E9D11C700A900DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H277KHTAQ5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ToDoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.barisekinaslan.InteractiveWidgetKit.ToDoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		701E42E12E9D11C700A900DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H277KHTAQ5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ToDoWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ToDoWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.barisekinaslan.InteractiveWidgetKit.ToDoWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +527,15 @@
 			buildConfigurations = (
 				701E42C52E9D114E00A900DC /* Debug */,
 				701E42C62E9D114E00A900DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		701E42DF2E9D11C700A900DC /* Build configuration list for PBXNativeTarget "ToDoWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				701E42E02E9D11C700A900DC /* Debug */,
+				701E42E12E9D11C700A900DC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
